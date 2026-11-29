@@ -31,3 +31,17 @@ def show_movies(movies):
         return
     for movie in movies:
         print(movie["id"], "|", movie["title"], "|", movie["genre"], "|", movie["duration"], "мин")
+
+
+def delete_movie(movies):
+    text = input("ID фильма для удаления: ").strip()
+    if not text.isdigit():
+        print("ID должен быть числом")
+        return
+    movie_id = int(text)
+    for movie in movies:
+        if movie["id"] == movie_id:
+            movies.remove(movie)
+            print("Удалено:", movie["title"])
+            return
+    print("Фильм не найден")
