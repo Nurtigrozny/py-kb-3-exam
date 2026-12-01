@@ -1,7 +1,7 @@
 last_id = 0
 
 
-# --- Коммит 4: add_hall ---
+
 def add_hall(halls):
     global last_id
     name = input("Название зала: ").strip()
@@ -21,7 +21,7 @@ def add_hall(halls):
     print("Зал добавлен, ID:", last_id)
 
 
-# --- Коммит 5: show_halls ---
+
 def show_halls(halls):
     if not halls:
         print("Список залов пуст")
